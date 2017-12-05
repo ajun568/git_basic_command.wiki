@@ -49,4 +49,4 @@ git pull origin branch_name
 ```
 git merge branch_name
 ```
-[跳到英文文档](https://github.com/ajun568/git_basic_command/wiki)
+### [跳到英文文档](https://github.com/ajun568/git_basic_command)
