@@ -1,2 +1,52 @@
-# git基础命令 中文文档
-> 
+# git中文文档
+> 本文档是关于git基础指令的文档
+
+* 帮助命令
+```
+git help
+```
+* 克隆远程库代码
+```
+git clone store_address
+```
+* 检查当前状态
+```
+git status
+```
+* 检查更改的不同
+```
+git diff
+```
+* 打印该分支的改动信息(作者，时间，commit内容)
+```
+git log
+```
+* 创建新分支 **git branch则为查看当前所有分支**
+```
+git branch new_name
+```
+* 切换分支 **创建并切换分支用`git checkout -b branch_name`**
+```
+git checkout
+```
+* 提交文件 **"."代表全部**
+```
+git add .
+```
+* 给文件附上内容简介`message`
+```
+git commit -m"message"
+```
+* 提交到远程分支 **没有origin就是提交到本地分支，下同**
+```
+git push origin branch_name
+```
+* 拉取远程分支的内容
+```
+git pull origin branch_name
+```
+* 合并分支 **决不允许子分支与子分支合并**
+```
+git merge branch_name
+```
+[跳到英文文档](https://github.com/ajun568/git_basic_command/wiki)
