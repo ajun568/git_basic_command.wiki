@@ -49,6 +49,31 @@ git pull origin branch_name
 ```
 git merge branch_name
 ```
+* 重命名本地分支 **重命名远程分支流程：重命名本地->删除远程->推到远程**
+```
+git branch -m old_name new_name
+```
+* 删除本地分支
+```
+git branch -D branch_name
+```
+* 删除远程分支
+```
+git push origin --delete branch_name
+```
+* 版本回退 回退到上一/上N版本
+```
+git reset --hard HEAD^
+git reset --hard HEAD~N
+```
+* 版本回退 回退到指定ID版本
+```
+git reset --hard commit_id
+```
+* 查看版本ID <用于错误回滚流程后的复原`git reset --hard commit_id`>
+```
+git reflog
+```
 > 整体流程
 ```
 mkdir folders
