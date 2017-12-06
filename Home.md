@@ -49,4 +49,22 @@ git pull origin branch_name
 ```
 git merge branch_name
 ```
+> 整体流程
+```
+mkdir folders
+git clone origin_address
+cd folders
+npm install
+npm run dev <看配置文件运行方式>
+<open a new window>
+git checkout -b develop
+(git pull origin develop)
+git checkout -b feature/xxx/xxx
+git add .
+git commit -m"xxx"
+git push origin feature/xxx/xxx
+git checkout develop
+git pull origin develop
+git merge feature/xxx/xxx <resolve the conflict>
+```
 ### [跳到英文文档](https://github.com/ajun568/git_basic_command)
