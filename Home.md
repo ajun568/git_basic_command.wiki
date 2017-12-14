@@ -9,7 +9,7 @@ git help
 ```
 git clone store_address
 ```
-* 检查当前状态
+* 检查当前状态（血的教训，每次pull/checkout前一定要看看分支是否干净）
 ```
 git status
 ```
